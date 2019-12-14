@@ -19,6 +19,14 @@
 * Ecommerce
 * Analytics 
 
+#### Keywords
+* In momory DB
+* Disk Based DB
+* IMDG
+* IMDB
+* Cahing
+
+
 ### References:
 * https://en.wikipedia.org/wiki/List_of_in-memory_databases
  
