@@ -16,6 +16,7 @@
 * In memory databases
 
 ##### Use cases
+* When an application data intensive type then in memory db is the best choice
 * Ecommerce
 * Analytics 
 
