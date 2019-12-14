@@ -7,6 +7,8 @@
 * In-memory data grid (IMDG), which is a distributed system that can store and process data in memory to build high-speed applications, has provisions for IMDB capabilities
 * Data structures in IMDGs known as “maps” are basically key-value stores that can be used as an IMDB.
 * In-memory caching systems are used to speed up access to slow databases (especially disk-based), essentially emulating the performance of IMDBs.
+* these caches are not true IMDBs since they do not store data long term, they work in conjunction with disk-based databases as a (mostly) functional equivalent to IMDBs. 
+* The IMDBs temporarily store frequently-accessed data that reside in the underlying database to deliver that data faster to applications
 
 #### Types of DB's
 * Disk Based databases
