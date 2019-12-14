@@ -30,6 +30,16 @@
 * IMDB
 * Cahing
 
+#### 
+* Hazle (in the past)cat cannot hold bid jvm heaps may cause many clients disconnections from cluster(this needs to be handled  via code by implementing try mechanisms)  
+
+#### IMDB
+* H2
+* SQLite
+* Redis
+* Hazle Cast
+* SAP HANA
+
 
 ### References:
 * https://en.wikipedia.org/wiki/List_of_in-memory_databases
