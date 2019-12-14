@@ -9,6 +9,10 @@
 * Disk Based databases
 * In memory databases
 
+##### Use cases
+* Ecommerce
+* Analytics 
+
 ### References:
 * https://en.wikipedia.org/wiki/List_of_in-memory_databases
  
