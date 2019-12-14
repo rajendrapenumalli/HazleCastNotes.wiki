@@ -12,7 +12,7 @@
 * Hazelcast IMDG is often used as a caching system for speeding up access to data that resides in disk-based databases.
 
 #### Types of DB's
-* Disk Based databases
+* Disk based databases
 * In memory databases
 
 ##### Use cases
