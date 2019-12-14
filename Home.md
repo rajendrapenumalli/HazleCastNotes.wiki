@@ -31,7 +31,7 @@
 * Cahing
 
 #### 
-* Hazle (in the past)cat cannot hold bid jvm heaps may cause many clients disconnections from cluster(this needs to be handled  via code by implementing try mechanisms)  
+* Hazle (in the past)cat cannot hold bid jvm heaps may (rarely)cause many clients disconnections from cluster(this needs to be handled  via code by implementing try mechanisms)  
 
 #### IMDB
 * H2
