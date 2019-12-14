@@ -1,3 +1,6 @@
+### Cahing Importance in Applications
+![Cahe_Db](https://github.com/rajendrapenumalli/HazleCastNotes/blob/master/Cahe_Db.jpeg)
+
 ### HazleCast: IMDG (In Memory Data Grid)
 * Written in Java
 * Helps to access data faster from memory instead of DB (improves application response time utlimately improves customer experience)
